@@ -392,11 +392,11 @@ header {
   font-size: 1.4rem;
   font-weight: bold;
   text-align: center;
-  color: #f99;
+  color: #FFFF33;
   margin: 10px;
 }
 .emergency_date {
-	color: #FFFF33;
+	color: #f99;
 	font-size: 14px;
 	font-weight: normal;
 	line-height: 10px;
