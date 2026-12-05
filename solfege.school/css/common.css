@@ -375,7 +375,7 @@ header {
   color: inherit;
 }
 .emergency_notice {
-  margin: auto;
+  margin: 0 auto;
   font-size: 1rem; 
   color: #ffffff;
 }
@@ -388,11 +388,18 @@ header {
   background-color: #444444;
   padding: 0.3rem 0.8rem;
 }
+.emergency_title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-align: center;
+  color: #f99;
+  margin: 10px;
+}
 .emergency_date {
 	color: #FFFF33;
 	font-size: 14px;
 	font-weight: normal;
-	line-height: 12px;
+	line-height: 10px;
 	margin-bottom: 5px;
 	margin-top: 5px;
 }
